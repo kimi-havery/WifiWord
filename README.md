@@ -1,8 +1,8 @@
 # One Word for Your Wi-Fi — Ghosting
 
-[![Bounty](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/badge)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
-[![Rank](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/rank/kimi-havery)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
-[![Reward](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/reward)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
+![bounty](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72.svg)
+![rank](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/kimi-havery/WifiWord/rank.svg)
+![reward](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/kimi-havery/WifiWord/reward.svg)
 
 One-word entry for the [One Word for Your Wi-Fi](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72) bounty on make.fun.
 
